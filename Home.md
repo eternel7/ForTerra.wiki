@@ -1,5 +1,14 @@
-Welcome to the ForTerra wiki!
+# Welcome to the ForTerra wiki!
 
+## Object handled
+1. User
+1. Spaceship
+1. Gunfire
+1. Asteroid
+1. Movement trace
+
+## Game code workflow
+[origin](http://stackoverflow.com/questions/11906145/multi-player-game-using-nodejs-and-socket-io)
 I have created a couple real-time games like this. One was multi-player Asteroids (everyone was shooting at the asteroids, co-op play). I had great response time -- BUT, I was NOT "spamming" all clients with too much data -- this may be a problem. I got the game to run at 60 fps on the client with the server processing the physics at 30 fps. It only worked when all clients were Chrome (so they had web-sockets). Most browsers today support web sockets. I would check to make sure you have sockets first. Second, I wouldn't send too much data to all clients: One way is to process the physics on the server at a known rate (like 30 frames-per-second). Also, be processing the physics on the client. Send end-user-changes to all clients on the 30 fps boundary (not when you get the data). For asteroids this means: Each client AND the server knows the following:
 
 1. Where every player-ship is, and everything about that ship (facing direction, floating direction, if boost is on or off)
