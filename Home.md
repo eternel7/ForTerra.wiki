@@ -27,5 +27,6 @@ Now ...
 1. The server tick (30 times a second): Process all queued events:
 1. On a request to rotate a ship: Actually rotate the ship. Broadcast the ship data to everyone (location, facing-direction, velocity ...)
 1. When a client gets a update-event from the server, it crams that new "correct" data from the server into it's local space. Note: If a client can't process everything at 30 fps, the ships will "jump" to their correct locations when the data is sent.
+
 ## Learning
 [Multiplayer game with nodejs phaser.io and sockets.io tutorial](http://ezelia.com/2014/tutorial-creation-dun-jeu-multi-joueurs-basique-avec-phaser-et-eureca-io)
